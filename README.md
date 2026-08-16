@@ -6,8 +6,8 @@ It provides a simple and user-friendly interface for managing passwords and cred
 
 ## 🌐 Live Demo
 
-[🚀 View Live Project]:- pass-op-six-omega.vercel.app
----
+[🚀 View Live Project](https://pass-op-six-omega.vercel.app/)
+
 
 ## ✨ Features
 
